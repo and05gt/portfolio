@@ -118,7 +118,7 @@ const ProjectPageClient = ({ project }: ProjectPageClientProps) => {
               fill
               priority
               sizes="(max-width: 1024px) 100vw, 1024px"
-              className="object-cover object-top"
+              className="object-top"
             />
           </div>
         </motion.div>

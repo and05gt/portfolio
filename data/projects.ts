@@ -24,6 +24,63 @@ export interface Project {
 
 export const PROJECTS: Project[] = [
   {
+    id: 'announcements-api',
+    title: 'Announcements Board REST API',
+    subtitle: 'Backend Service & OpenAPI Spec',
+    description:
+      'A production-ready JSON REST API for an announcements board featuring JWT authentication with refresh token rotation, Cloudinary media uploads, Zod schema validation, and auto-generated Swagger UI documentation.',
+    imageUrl: '/images/announcements-api.webp',
+    tags: [
+      'Node.js',
+      'Express.js',
+      'TypeScript',
+      'Prisma',
+      'PostgreSQL',
+      'Zod',
+      'JWT',
+      'Cloudinary',
+      'Swagger UI',
+      'Vitest',
+    ],
+    demoUrl: 'https://announcements-backend.vercel.app/api-docs',
+    githubUrl: 'https://github.com/and05gt/announcements-backend',
+    featured: true,
+    overview:
+      'A pure JSON REST API without server-side HTML rendering, architected to serve web and mobile frontend clients over HTTP. The system implements a dual-token authentication flow (15-minute access tokens and 7-day rotating refresh tokens), strict ownership-based authorization, automated OpenAPI specification generation from Zod schemas, and comprehensive integration testing against an isolated PostgreSQL instance.',
+    architecture: {
+      frontend:
+        'Headless JSON API consumed by external web/mobile clients, complete with an interactive Swagger UI portal (/api-docs) generated automatically via @asteasolutions/zod-to-openapi.',
+      backend:
+        'Node.js and Express 5 structured into modular routes, controllers, middleware, and Zod validators, instrumented with Pino structured JSON logging.',
+      database:
+        'PostgreSQL managed via Prisma 7 ORM using @prisma/adapter-pg across three relational models: User, RefreshToken, and Announcement.',
+      authAndSecurity:
+        'Stateless JWT bearer auth with refresh token rotation, bcrypt password hashing, Helmet security headers, strict CORS origin allowlisting, and express-rate-limit protection.',
+    },
+    features: [
+      'JWT authentication flow with short-lived access tokens (15m) and 7-day refresh token rotation',
+      'Ownership-based access control allowing users to edit or delete only their own announcements',
+      'Paginated, searchable, and sortable public announcement feed (/announcements)',
+      'Multipart file handling via Multer integrated with Cloudinary cloud media storage',
+      'Single-source-of-truth validation and OpenAPI 3.0 documentation powered by Zod',
+      'Automated unit and integration test suite running with Vitest and Supertest on an isolated test DB',
+    ],
+    challenges: [
+      {
+        problem:
+          'Preventing documentation drift between runtime request validation rules and external OpenAPI/Swagger specifications.',
+        solution:
+          'Unified request validation and API documentation using @asteasolutions/zod-to-openapi, ensuring every Zod schema update automatically reflects in the interactive Swagger UI.',
+      },
+      {
+        problem:
+          'Securing long-lived user sessions without sacrificing stateless API performance or leaving revoked tokens active.',
+        solution:
+          'Engineered a database-backed RefreshToken rotation mechanism that invalidates used refresh tokens upon renewal and revokes active tokens on logout.',
+      },
+    ],
+  },
+  {
     id: 'lms-platform',
     title: 'Modern Fullstack LMS Platform',
     subtitle: 'EdTech / E-Learning Solution',
@@ -32,7 +89,7 @@ export const PROJECTS: Project[] = [
     tags: ['Next.js', 'TypeScript', 'Prisma', 'MySQL', 'Stripe'],
     demoUrl: 'https://lms-platform-neon-six.vercel.app/',
     githubUrl: 'https://github.com/and05gt/lms-platform',
-    imageUrl: '/images/lms-platform.png',
+    imageUrl: '/images/lms-platform.webp',
     featured: true,
     overview:
       'This application provides a production-grade digital learning platform. It allows users to browse course catalogs, track real-time video progress, manage their enrolled content, and safely purchase access via Stripe Checkout with signature-verified webhooks.',
@@ -84,7 +141,7 @@ export const PROJECTS: Project[] = [
     ],
     demoUrl: 'https://rental-car-xi-blue.vercel.app/',
     githubUrl: 'https://github.com/and05gt/rental-car',
-    imageUrl: '/images/rental-car.png',
+    imageUrl: '/images/rental-car.webp',
     featured: true,
     overview:
       'RentalCar is a modern, responsive web application designed for renting cars efficiently. It solves common web catalogue performance bottlenecks by leveraging Next.js Server Components with TanStack Query prefetching and client-side cache hydration, delivering instant page transitions without loading flickers.',
@@ -121,7 +178,7 @@ export const PROJECTS: Project[] = [
     ],
   },
   {
-    id: 'resume-checker',
+    id: 'resume-checker-api',
     title: 'Resume Checker (Backend & API)',
     subtitle: 'Career Analytics Platform',
     description:
@@ -136,7 +193,7 @@ export const PROJECTS: Project[] = [
     ],
     demoUrl: 'https://resume-checker-backend-rho.vercel.app/',
     githubUrl: 'https://github.com/and05gt/resume-checker-backend',
-    imageUrl: '/images/resume-checker.png',
+    imageUrl: '/images/resume-checker.webp',
     featured: false,
     overview:
       'Developed the core server-side engine for a resume auditing dashboard. Responsible for architecting API endpoints, file upload validation, text extraction routines, and scoring logic while integrating seamlessly into a pre-existing frontend interface.',

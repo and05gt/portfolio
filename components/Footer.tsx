@@ -16,14 +16,14 @@ const Footer = () => {
         </div>
         <div className="flex items-center gap-6 text-xs text-(--content-secondary)">
           <Link
-            href="https://github.com"
+            href="https://github.com/and05gt"
             target="_blank"
             rel="noopener noreferrer"
             className="hover:text-white transition-colors">
             GitHub
           </Link>
           <Link
-            href="https://linkedin.com"
+            href="https://www.linkedin.com/in/andrii-demus/"
             target="_blank"
             rel="noopener noreferrer"
             className="hover:text-white transition-colors">

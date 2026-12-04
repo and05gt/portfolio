@@ -33,6 +33,8 @@ export const STACK_DATA: SkillCategory[] = [
       { name: 'Python' },
       { name: 'MongoDB' },
       { name: 'MySQL' },
+      { name: 'PostgreSQL' },
+      { name: 'Prisma' },
       { name: 'RESTful APIs' },
     ],
   },
@@ -45,6 +47,7 @@ export const STACK_DATA: SkillCategory[] = [
       { name: 'Git / GitHub' },
       { name: 'Responsive Web Design' },
       { name: 'Software Architecture' },
+      { name: 'Vitest' },
     ],
   },
 ];

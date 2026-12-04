@@ -37,7 +37,7 @@ const ProjectCard = ({ project, index }: ProjectCardProps) => {
             alt={`${project.title} homepage screenshot`}
             fill
             sizes="(max-width: 768px) 100vw, 50vw"
-            className="object-cover object-top transition-transform duration-500 ease-out group-hover:scale-105"
+            className="object-top transition-transform duration-500 ease-out group-hover:scale-105"
           />
           <div className="absolute inset-0 bg-linear-to-t from-(--surface)/40 via-transparent to-transparent opacity-60 group-hover:opacity-20 transition-opacity duration-300" />
         </div>
