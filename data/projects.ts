@@ -193,7 +193,7 @@ export const PROJECTS: Project[] = [
     ],
     demoUrl: 'https://resume-checker-backend-rho.vercel.app/',
     githubUrl: 'https://github.com/and05gt/resume-checker-backend',
-    imageUrl: '/images/resume-checker.webp',
+    imageUrl: '/images/resume-checker-api.webp',
     featured: false,
     overview:
       'Developed the core server-side engine for a resume auditing dashboard. Responsible for architecting API endpoints, file upload validation, text extraction routines, and scoring logic while integrating seamlessly into a pre-existing frontend interface.',
