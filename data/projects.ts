@@ -191,7 +191,7 @@ export const PROJECTS: Project[] = [
       'MongoDB',
       'Document Parsing',
     ],
-    demoUrl: 'https://resume-checker-backend-rho.vercel.app/',
+    demoUrl: 'https://resume-checker-backend-rho.vercel.app/api/api-docs',
     githubUrl: 'https://github.com/and05gt/resume-checker-backend',
     imageUrl: '/images/resume-checker-api.webp',
     featured: false,
