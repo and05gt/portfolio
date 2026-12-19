@@ -42,7 +42,7 @@ export const PROJECTS: Project[] = [
       'Swagger UI',
       'Vitest',
     ],
-    demoUrl: 'https://announcements-backend.vercel.app/api-docs',
+    demoUrl: 'https://announcements-backend.onrender.com/api-docs/',
     githubUrl: 'https://github.com/and05gt/announcements-backend',
     featured: true,
     overview:
@@ -191,7 +191,7 @@ export const PROJECTS: Project[] = [
       'MongoDB',
       'Document Parsing',
     ],
-    demoUrl: 'https://resume-checker-backend-rho.vercel.app/api/api-docs',
+    demoUrl: 'https://resume-checker-backend-0pwe.onrender.com/api/api-docs/',
     githubUrl: 'https://github.com/and05gt/resume-checker-backend',
     imageUrl: '/images/resume-checker-api.webp',
     featured: false,
